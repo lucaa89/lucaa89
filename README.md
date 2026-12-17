@@ -1,6 +1,6 @@
 ### Hi, I'm Luca 👋
 
-Math & Economics student at Duke University (Statistics minor).
+Math & Economics student at Duke University (Stats minor).
 
 - 🔬 Research assistant in population health economics and stochastic optimization
 - 🛠️ Stata · R · Python · SQL · Git · web scraping · web development (HTML, CSS, JavaScript)
